@@ -60,7 +60,7 @@ const About = () => {
             <SectionTitle
               eyebrow="Our Mission "
               title="Creating Opportunities. Inspiring Greatness."
-              description="Future Stars Academy is a youth development organization committed to providing educational support, mentorship, leadership training, and soccer development for children and communities."
+              description="Future Stars Academy is a non-profit 501(c)(3)youth development organization committed to providing educational support, mentorship, leadership training, and soccer development for children and communities."
             />
             <div className="mission-section__cards">
               {missionCards.map((card) => (
